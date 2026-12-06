@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=220&section=header&text=As'ad%20Mahmud%20Akram&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Fullstack%20Web%20Developer%20•%20UI/UX%20•%20Network%20Enthusiast&descSize=17&descAlignY=60" width="100%" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=220&section=header&text=As'ad%20Mahmud%20Akram&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Fullstack%20Web%20Developer%20•%20Network%20Enthusiast&descSize=17&descAlignY=60" width="100%" alt="header" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=B18CE0&center=true&vCenter=true&width=620&lines=Halo%2C+saya+Akram+%F0%9F%91%8B;Membangun+web+yang+rapi+%26+fungsional;Next.js+%7C+Laravel+%7C+Mikrotik+%7C+AI;Terbuka+untuk+freelance+%26+remote+%F0%9F%9A%80" alt="Typing SVG" />
@@ -23,7 +23,7 @@ const akram = {
   nama: "As'ad Mahmud Akram",
   pendidikan: "D3 Teknologi Komputer — UTDI Yogyakarta",
   lokasi: "Yogyakarta / Klaten, Indonesia 🇮🇩",
-  fokus: ["Fullstack Development", "UI/UX Design", "Network Engineering", "AI Integration"],
+  fokus: ["Fullstack Development", "Network Engineering", "AI Integration"],
   sedangDipelajari: ["MySQL", "Linux", "Cloud"],
   statusKerja: "Open to freelance & remote",
 };
