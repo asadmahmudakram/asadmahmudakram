@@ -79,6 +79,40 @@ const akram = {
   <tr>
     <td width="33%" valign="top">
 
+### 📰 Senapati Nusantara
+Portal kurasi berita dari berbagai media nasional dengan tautan langsung ke sumber asli. Ada kategori, agenda, galeri kegiatan, profil, dan kontak. Responsif di desktop maupun mobile.
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+[**Live Site →**](https://senapatinusantara.org)
+
+</td>
+    <td width="33%" valign="top">
+
+### 🏪 Portal Data UMKM Klaten
+Portal web untuk mencatat, memantau, dan mempublikasikan data UMKM Kabupaten Klaten. Dilengkapi dashboard ringkasan, grafik sebaran per kecamatan, input data dengan validasi, dan basis data usaha yang bisa dicari.
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+</td>
+    <td width="33%" valign="top">
+
+### ⛰️ Bawana Mountain Trip
+Website informasi dan panduan jalur pendakian gunung di Jawa Tengah, mencakup 12 gunung populer termasuk Merbabu dan Sumbing. Terintegrasi data cuaca Open-Meteo.
+
+![Responsive](https://img.shields.io/badge/Responsive-Web-2ea043?style=flat-square)
+![Open-Meteo](https://img.shields.io/badge/Open--Meteo-API-b18ce0?style=flat-square)
+
+[**Live Site →**](https://bawanatrip.vercel.app)
+
+</td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+
 ### 🎓 Tutor-TA
 Asisten cerdas berbasis **Gemini 2.0 Flash** untuk membantu mahasiswa tingkat akhir menganalisis jurnal, memeriksa struktur tugas akhir, dan mereview draft.
 
@@ -102,7 +136,7 @@ Aplikasi kesehatan mental berbasis AI untuk pengguna Indonesia: curhat harian, a
     <td width="33%" valign="top">
 
 ### 💸 AppSiDompet
-Aplikasi mobile pencatat pemasukan dan pengeluaran harian, dibuat dengan **Kotlin** dan **SQLite**.
+Aplikasi mobile pencatat pemasukan dan pengeluaran harian, dibuat dengan **Kotlin** di Android Studio dan **SQLite** untuk penyimpanan lokal.
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
